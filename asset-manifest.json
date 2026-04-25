@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ecommerce-ui/static/css/main.e6c13ad2.css",
+    "main.js": "/ecommerce-ui/static/js/main.e942349f.js",
+    "static/js/453.026ebbd0.chunk.js": "/ecommerce-ui/static/js/453.026ebbd0.chunk.js",
+    "index.html": "/ecommerce-ui/index.html",
+    "main.e6c13ad2.css.map": "/ecommerce-ui/static/css/main.e6c13ad2.css.map",
+    "main.e942349f.js.map": "/ecommerce-ui/static/js/main.e942349f.js.map",
+    "453.026ebbd0.chunk.js.map": "/ecommerce-ui/static/js/453.026ebbd0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.e942349f.js"
+  ]
+}
